@@ -386,3 +386,31 @@ html {scroll-behavior:smooth;}
 
 .biz-tags {display:flex; flex-wrap:wrap; gap:6px; margin-top:12px;}
 .biz-tags span {font-size:11px; line-height:1.4; color:#555; background:#fff; border:1px solid #e5e5e5; padding:3px 8px;}
+
+/* ===== 2026 header redesign ===== */
+@font-face {font-family:'Inter'; font-style:normal; font-weight:100 900; font-display:swap; src:url('/fonts/inter-600.woff2') format('woff2');}
+#header {background:#fff; z-index:200;}
+#header .logo {width:1100px; margin:0 auto; padding:28px 0 26px; display:flex; align-items:center; justify-content:center; position:relative;}
+#header .logo_img {float:none; margin:0;}
+#header .logo_img > a {display:flex; align-items:center; gap:26px;}
+#header .logo-mark {height:96px; width:auto; display:block;}
+#header .logo-div {display:block; width:1px; height:66px; background:#d7dbe3;}
+#header .logo-word {font-family:'Inter','Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif; font-size:42px; font-weight:700; color:#16294b; letter-spacing:-0.025em; line-height:1;}
+#header .logo-word em {font-style:normal; color:#cf1f2f;}
+#header .tm {position:absolute; right:0; top:50%; transform:translateY(-50%); padding:0; float:none;}
+#header .tm p {float:left; font-size:11px; letter-spacing:.1em; color:#9aa0aa; margin-left:22px;}
+#header .tm p a {color:#9aa0aa;}
+#header .tm p a:hover {color:#16294b;}
+#header .gnb {display:flex; width:1100px; margin:0 auto; background:#16294b; border-bottom:3px solid #cf1f2f; position:relative;}
+#header .gnb > li {float:none; flex:1 1 0; position:relative;}
+#header .gnb > li > a {display:block; padding:22px 0 21px; text-align:center; font-size:16px; font-weight:700; letter-spacing:.15em; color:#fff;}
+#header .gnb > li > a img {display:none;}
+#header .gnb > li > a:hover, #header .gnb > li:hover > a {background:#1e3560;}
+#header .gnb li .gsub {top:100%; left:50%; margin-left:-125px; width:250px; background:#fff; border:1px solid #e2e6ee; border-top:3px solid #cf1f2f; box-shadow:0 18px 36px rgba(15,27,52,.16); padding:8px 0; text-indent:0; z-index:1000;}
+#header .gnb li .gsub li {float:none; padding:0; width:auto; text-align:left;}
+#header .gnb li .gsub li a {display:block; padding:9px 20px; background:#fff; color:#2b3548; font-size:14px; letter-spacing:-0.01em;}
+#header .gnb li .gsub li a.fi, #header .gnb li .gsub li a.la {padding:9px 20px;}
+#header .gnb li .gsub li a:hover {background:#f3f6fa; color:#cf1f2f; font-weight:700;}
+#header .gnb li .gsub#submenu03 {width:560px; margin-left:-280px;}
+#header .gnb li .gsub#submenu03 li {float:left !important; width:50%;}
+#submenu01, #submenu02, #submenu04 {text-indent:0 !important;}
