@@ -383,3 +383,6 @@ html {scroll-behavior:smooth;}
 .biz-grid > .biz-item:last-child:nth-child(3n+1) .biz-num {flex:0 0 auto;}
 .biz-grid > .biz-item:last-child:nth-child(3n+1) h3 {margin:0; flex:0 0 auto;}
 .biz-grid > .biz-item:last-child:nth-child(3n+1) p:last-child {margin:0; flex:1 1 auto;}
+
+.biz-tags {display:flex; flex-wrap:wrap; gap:6px; margin-top:12px;}
+.biz-tags span {font-size:11px; line-height:1.4; color:#555; background:#fff; border:1px solid #e5e5e5; padding:3px 8px;}
