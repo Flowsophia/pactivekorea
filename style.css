@@ -277,25 +277,25 @@ table.sub102_tb tr td.tb_ti {background:#f3f7fc}
 
 html {scroll-behavior:smooth;}
 
-#inquiry {width:100%; min-width:1200px; background:#f3f4f5; border-top:1px solid #e6e6e6; padding:74px 0 84px; position:relative;}
+#inquiry {width:100%; min-width:1200px; background:#fff7e0; border-top:1px solid #f2e2b6; padding:74px 0 84px; position:relative;}
 .inq-inner {width:1100px; margin:0 auto;}
 .inq-head {text-align:center; margin-bottom:42px;}
 .inq-head .kicker {font-size:12px; letter-spacing:.3em; color:#ff3116; font-weight:700;}
 .inq-head h2 {font-size:32px; color:#111; font-weight:700; letter-spacing:-0.02em; margin:12px 0 14px;}
-.inq-head p {font-size:15px; color:#666; line-height:1.7; letter-spacing:-0.01em;}
+.inq-head p {font-size:15px; color:#6d6046; line-height:1.7; letter-spacing:-0.01em;}
 
-.inq-card {background:#fff; border:1px solid #e4e4e4; box-shadow:0 14px 44px rgba(0,0,0,.05); padding:46px 50px; display:flex; gap:54px;}
+.inq-card {background:#fffdf7; border:1px solid #f0e1bd; border-radius:8px; box-shadow:0 16px 44px rgba(176,138,54,.10); padding:46px 50px; display:flex; gap:50px;}
 .inq-form {flex:1 1 auto; min-width:0;}
-.inq-aside {width:288px; flex:0 0 288px; border-left:1px solid #eee; padding-left:44px;}
+.inq-aside {width:300px; flex:0 0 300px; align-self:flex-start; background:#fff5d8; border:1px solid #f1e1b4; border-radius:6px; padding:26px 26px 28px;}
 
 .inq-field {margin-bottom:20px;}
-.inq-field label, .inq-lbl {display:block; font-size:13px; font-weight:600; color:#222; margin-bottom:8px; letter-spacing:-0.01em;}
+.inq-field label, .inq-lbl {display:block; font-size:13px; font-weight:600; color:#3f3729; margin-bottom:8px; letter-spacing:-0.01em;}
 .inq-field label em, .inq-lbl em {color:#ff3116; font-style:normal; margin-left:2px;}
-.inq-field input[type=text], .inq-field input[type=email], .inq-field input[type=tel], .inq-field textarea, .inq-field select {width:100%; border:1px solid #d9d9d9; background:#fff; font-family:'Nanum Gothic','나눔고딕','Malgun Gothic','맑은 고딕'; font-size:14px; color:#222; padding:12px 14px; border-radius:4px; box-sizing:border-box; transition:border-color .15s, box-shadow .15s; -webkit-appearance:none; appearance:none;}
+.inq-field input[type=text], .inq-field input[type=email], .inq-field input[type=tel], .inq-field textarea, .inq-field select {width:100%; border:1px solid #e6d8b4; background:#fffef9; font-family:'Nanum Gothic','나눔고딕','Malgun Gothic','맑은 고딕'; font-size:14px; color:#2f2a20; padding:12px 14px; border-radius:5px; box-sizing:border-box; transition:border-color .15s, box-shadow .15s; -webkit-appearance:none; appearance:none;}
 .inq-field select {background:#fff url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%23888'/%3E%3C/svg%3E") no-repeat right 14px center; padding-right:32px;}
 .inq-field textarea {min-height:142px; resize:vertical; line-height:1.65;}
-.inq-field input:focus, .inq-field textarea:focus, .inq-field select:focus {outline:0; border-color:#ff3116; box-shadow:0 0 0 3px rgba(255,49,22,.10);}
-.inq-field input::placeholder, .inq-field textarea::placeholder {color:#b5b5b5;}
+.inq-field input:focus, .inq-field textarea:focus, .inq-field select:focus {outline:0; border-color:#e0a32e; box-shadow:0 0 0 3px rgba(224,163,46,.18); background:#fff;}
+.inq-field input::placeholder, .inq-field textarea::placeholder {color:#b7a98a;}
 .inq-row {display:flex; gap:20px;}
 .inq-row .inq-field {flex:1 1 0; min-width:0;}
 
@@ -306,18 +306,18 @@ html {scroll-behavior:smooth;}
 .inq-types {display:flex; flex-wrap:wrap; gap:10px;}
 .inq-types label {display:inline-flex; margin:0; cursor:pointer; position:relative;}
 .inq-types input {position:absolute; opacity:0; width:0; height:0;}
-.inq-types span {display:inline-block; padding:10px 17px; border:1px solid #d9d9d9; border-radius:999px; font-size:13px; color:#555; background:#fff; transition:all .15s;}
-.inq-types input:checked + span {background:#ff3116; border-color:#ff3116; color:#fff; font-weight:600;}
-.inq-types label:hover span {border-color:#ff3116; color:#ff3116;}
-.inq-types input:checked + span:hover {color:#fff;}
+.inq-types span {display:inline-block; padding:10px 17px; border:1px solid #e6d8b4; border-radius:999px; font-size:13px; color:#5c5140; background:#fffef9; transition:all .15s;}
+.inq-types input:checked + span {background:#ffe6a8; border-color:#e0a32e; color:#5a3f00; font-weight:700;}
+.inq-types label:hover span {border-color:#e0a32e; color:#8a5d00;}
+.inq-types input:checked + span:hover {color:#5a3f00;}
 
-.inq-consent {display:flex; align-items:flex-start; gap:9px; font-size:12px; color:#666; line-height:1.6; margin:6px 0 22px; cursor:pointer; letter-spacing:-0.01em;}
+.inq-consent {display:flex; align-items:flex-start; gap:9px; font-size:12px; color:#6d6046; line-height:1.6; margin:6px 0 22px; cursor:pointer; letter-spacing:-0.01em;}
 .inq-consent input {margin:3px 0 0 0; flex:0 0 auto;}
 
 .inq-btn {appearance:none; -webkit-appearance:none; border:0; background:#ff3116; color:#fff; font-family:'Nanum Gothic','나눔고딕','Malgun Gothic','맑은 고딕'; font-size:15px; font-weight:700; padding:15px 42px; border-radius:4px; cursor:pointer; letter-spacing:.01em; transition:background .15s;}
 .inq-btn:hover {background:#e0270d;}
 .inq-btn:disabled {background:#f0a49a; cursor:default;}
-.inq-note {font-size:12px; color:#999; margin-left:14px;}
+.inq-note {font-size:12px; color:#a08a5a; margin-left:14px;}
 
 .inq-status {display:none; margin-top:18px; padding:16px 18px; border-radius:4px; font-size:13px; line-height:1.65;}
 .inq-status.show {display:block;}
@@ -329,13 +329,13 @@ html {scroll-behavior:smooth;}
 .inq-status .inq-mail {background:#ff3116; color:#fff;}
 .inq-status .inq-copy {background:#fff; color:#ff3116;}
 
-.inq-aside h3 {font-size:16px; color:#111; font-weight:700; margin-bottom:20px;}
+.inq-aside h3 {font-size:16px; color:#2f2a20; font-weight:700; margin-bottom:20px;}
 .inq-aside dl {margin:0;}
-.inq-aside dt {font-size:12px; color:#999; letter-spacing:.04em; margin-top:18px;}
+.inq-aside dt {font-size:11px; color:#a08a5a; letter-spacing:.06em; margin-top:16px;}
 .inq-aside dt:first-child {margin-top:0;}
-.inq-aside dd {margin:5px 0 0 0; font-size:14px; color:#333; line-height:1.6; letter-spacing:-0.01em;}
-.inq-aside dd a {color:#222; border-bottom:1px solid #ddd;}
-.inq-aside dd a:hover {color:#ff3116; border-color:#ff3116;}
+.inq-aside dd {margin:5px 0 0 0; font-size:13px; color:#3f3729; line-height:1.6; letter-spacing:-0.01em;}
+.inq-aside dd a {color:#3f3729; border-bottom:1px solid #e0cfa2;}
+.inq-aside dd a:hover {color:#b07800; border-color:#e0a32e;}
 
 .inq-float {position:fixed; right:26px; bottom:26px; z-index:9000; background:#ff3116; color:#fff !important; font-size:14px; font-weight:700; padding:14px 22px; border-radius:999px; box-shadow:0 8px 24px rgba(255,49,22,.35); letter-spacing:.01em;}
 .inq-float:hover {background:#e0270d; color:#fff;}
