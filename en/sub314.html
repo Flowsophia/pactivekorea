@@ -18,15 +18,11 @@
 $(document).ready(function() {
 $("#topmenu .gnb>li").hover(function() {
 var aa = $(this).find("img");
-var aasrc = $(aa).attr("src")
-var on = aasrc.replace("_off","_on");
-$(aa).attr("src",on);
+if (aa.length) { var aasrc = $(aa).attr("src"); $(aa).attr("src", aasrc.replace("_off","_on")); }
 $(this).find(".gsub").slideDown("fast");
 } , function() {
 var aa = $(this).find("img");
-var aasrc = $(aa).attr("src")
-var off = aasrc.replace("_on","_off");
-$(aa).attr("src",off);
+if (aa.length) { var aasrc = $(aa).attr("src"); $(aa).attr("src", aasrc.replace("_on","_off")); }
 $(this).find(".gsub").slideUp("fast");
 });
 
@@ -112,6 +108,8 @@ delay : 5000	// 모션이 되는 중간 딜레이
                 <li><a href="../en/knowledge/index.html" class="la">Community</a></li>
             </ul>
         </li>
+    
+        <li><a href="../en/contact.html" class="gnb-a"><span class="gnb-t">CONTACT</span></a></li>
     </ul>
 </div>
 </div>

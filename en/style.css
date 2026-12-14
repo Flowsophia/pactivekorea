@@ -435,3 +435,23 @@ html {scroll-behavior:smooth;}
 .sub319 .con3 .img:nth-child(2) {padding: 50px 0;}
 .sub319 .con3 p {font-size: 14px;color: #3c3c3c;line-height: 1.5;}
 
+
+/* contact page */
+.contact-hero {padding:66px 0 10px; text-align:center; background:#fff;}
+.contact-hero .kicker {font-size:12px; letter-spacing:.3em; color:#cf1f2f; font-weight:700;}
+.contact-hero h2 {font-size:36px; color:#111; font-weight:700; letter-spacing:-0.02em; margin:14px 0 14px;}
+.contact-hero p {font-size:15px; color:#666; line-height:1.7;}
+.contact-wrap {width:1100px; margin:0 auto; padding:42px 0 76px;}
+.contact-grid {display:grid; grid-template-columns:repeat(4,1fr); gap:18px;}
+.contact-card {background:#fff; border:1px solid #ececec; border-top:3px solid #cf1f2f; padding:24px 22px 26px;}
+.contact-card h3 {font-size:11px; letter-spacing:.18em; color:#9a9a9a; font-weight:700; margin-bottom:12px;}
+.contact-card p {font-size:14px; color:#222; line-height:1.7; word-break:keep-all;}
+.contact-card a {color:#222;}
+.contact-card a:hover {color:#cf1f2f;}
+.contact-map {margin-top:28px; border:1px solid #e6e6e6; background:#f4f4f4;}
+.contact-map iframe {display:block; width:100%; height:380px; border:0;}
+.contact-map-link {text-align:right; font-size:13px; color:#888; padding-top:12px;}
+.contact-map-link a {color:#666;}
+.contact-map-link a:hover {color:#cf1f2f;}
+.contact-inquiry {padding-top:70px;}
+.inq-card.inq-card-solo {display:block; padding:46px 54px;}
