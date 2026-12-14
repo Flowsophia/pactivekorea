@@ -94,6 +94,7 @@
     var type = get('type') || '-';
     var phone = get('phone') ? (get('cc') + ' ' + get('phone')) : '-';
     var company = get('company') || '-';
+    var replyLang = get('reply_lang') || (isKo ? '한국어' : 'English');
     var subject = T.subject + ' ' + type + ' — ' + name;
     var body = [
       (isKo ? '이름' : 'Name') + ': ' + name,
@@ -101,6 +102,7 @@
       (isKo ? '이메일' : 'E-mail') + ': ' + email,
       (isKo ? '연락처' : 'Phone') + ': ' + phone,
       (isKo ? '문의 유형' : 'Inquiry type') + ': ' + type,
+      (isKo ? '답변 언어' : 'Reply in') + ': ' + replyLang,
       '',
       message
     ].join('\n');
@@ -118,6 +120,7 @@
       email: email,
       phone: phone,
       inquiry_type: type,
+      reply_language: replyLang,
       message: message,
       page: location.href
     };

@@ -230,6 +230,13 @@ delay : 5000	// 모션이 되는 중간 딜레이
               <label for="inq-msg">문의 내용 <em>*</em></label>
               <textarea id="inq-msg" name="message" placeholder="문의하실 내용을 자세히 적어주세요." required></textarea>
             </div>
+            <div class="inq-field inq-lang">
+              <label for="inq-lang">답변 언어</label>
+              <select id="inq-lang" name="reply_lang">
+                <option value="한국어">한국어</option>
+                <option value="English">English</option>
+              </select>
+            </div>
             <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
             <label class="inq-consent" for="inq-consent">
               <input type="checkbox" id="inq-consent" name="consent" value="yes" required>
