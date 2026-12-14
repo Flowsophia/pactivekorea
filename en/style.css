@@ -466,3 +466,11 @@ html {scroll-behavior:smooth;}
 @media (max-width:887px)  { body {zoom:0.66;} }
 @media (max-width:791px)  { body {zoom:0.57;} }
 @media (max-width:683px)  { body {zoom:0.50;} }
+
+/* ===== dropdown hover stability (2026-12-14) =====
+   Hovering an item used to switch it to bold, which changed the line box height
+   and made the floated two-column list re-wrap (an item on the left appeared to
+   vanish). Fixed line box + no weight change keeps every item in place. */
+#header .gnb li .gsub li a {box-sizing:border-box; height:36px; line-height:18px; padding:9px 20px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
+#header .gnb li .gsub li a.fi, #header .gnb li .gsub li a.la {padding:9px 20px; height:36px;}
+#header .gnb li .gsub li a:hover {font-weight:400;}
