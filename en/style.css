@@ -474,3 +474,8 @@ html {scroll-behavior:smooth;}
 #header .gnb li .gsub li a {box-sizing:border-box; height:36px; line-height:18px; padding:9px 20px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
 #header .gnb li .gsub li a.fi, #header .gnb li .gsub li a.la {padding:9px 20px; height:36px;}
 #header .gnb li .gsub li a:hover {font-weight:400;}
+
+/* greeting page */
+.sub101_tx .greet-lead {font-size:17px; color:#111; font-weight:700; letter-spacing:-0.01em;}
+.sub101_tx .greet-sign {margin-top:34px; text-align:right; color:#333; letter-spacing:0;}
+.sub101_tx .greet-sign b {color:#16294b; font-weight:700;}
