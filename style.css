@@ -458,3 +458,14 @@ html {scroll-behavior:smooth;}
 .contact-map-link a:hover {color:#cf1f2f;}
 .contact-inquiry {padding-top:70px;}
 .inq-card.inq-card-solo {display:block; padding:46px 54px;}
+
+/* ===== auto-fit for narrow windows (2026-12-14) =====
+   The layout is a fixed 1200px design. On windows narrower than that (or when
+   the browser is zoomed in), scale the whole page down so the full header,
+   including the 5-item menu and the KOREAN/ENGLISH links, always stays visible. */
+@media (max-width:1199px) { body {zoom:0.91;} }
+@media (max-width:1091px) { body {zoom:0.82;} }
+@media (max-width:983px)  { body {zoom:0.74;} }
+@media (max-width:887px)  { body {zoom:0.66;} }
+@media (max-width:791px)  { body {zoom:0.57;} }
+@media (max-width:683px)  { body {zoom:0.50;} }
