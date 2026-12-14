@@ -370,3 +370,16 @@ html {scroll-behavior:smooth;}
 .biz-num {font-size:12px; font-weight:700; letter-spacing:.2em; color:#ff3116;}
 .biz-item h3 {font-size:18px; color:#111; font-weight:700; margin:10px 0 8px;}
 .biz-item p {font-size:13px; color:#666; line-height:1.65; word-break:keep-all;}
+
+/* business groups */
+.biz-group {margin-top:44px; font-size:14px; font-weight:700; color:#111; letter-spacing:.02em; padding-left:14px; position:relative;}
+.biz-group:before {content:""; position:absolute; left:0; top:3px; width:5px; height:14px; background:#ff3116;}
+.biz-group + .biz-grid {margin-top:16px;}
+.biz-grid + .biz-group {margin-top:54px;}
+
+.biz-grid > .biz-item:last-child:nth-child(3n+1) {grid-column:span 3;}
+
+.biz-grid > .biz-item:last-child:nth-child(3n+1) {grid-column:span 3; display:flex; align-items:baseline; gap:22px; padding:22px 26px;}
+.biz-grid > .biz-item:last-child:nth-child(3n+1) .biz-num {flex:0 0 auto;}
+.biz-grid > .biz-item:last-child:nth-child(3n+1) h3 {margin:0; flex:0 0 auto;}
+.biz-grid > .biz-item:last-child:nth-child(3n+1) p:last-child {margin:0; flex:1 1 auto;}
