@@ -733,6 +733,13 @@ html {scroll-behavior:smooth;}
 .brand-hero-hildebrand {--brand-accent:#1c83a0; background:linear-gradient(135deg,#0b2f4a 0%,#1c6b8a 100%);}
 .brand-hero-flexofem {--brand-accent:#c0392b; background:linear-gradient(135deg,#2a1216 0%,#7e2029 100%);}
 .brand-hero-frigosystem {--brand-accent:#c8102e; background:linear-gradient(135deg,#240b10 0%,#7d1720 58%,#b83a1e 100%);}
+.brand-hero-ico {--brand-accent:#1e9bd7; background:linear-gradient(135deg,#08283d 0%,#0f567d 58%,#1e8fbe 100%);}
+.brand-hero-amdex {--brand-accent:#c78b3b; background:linear-gradient(135deg,#1d2630 0%,#45525e 55%,#8a6434 100%);}
+.brand-hero-tcs {--brand-accent:#f08a24; background:linear-gradient(135deg,#32120a 0%,#7c2d12 55%,#c45a16 100%);}
+.brand-hero-tecnomec3 {--brand-accent:#8c7ac8; background:linear-gradient(135deg,#211b3d 0%,#43366f 58%,#6e5aa5 100%);}
+.brand-hero-pactive-engineering {--brand-accent:#4b8fb5; background:linear-gradient(135deg,#0d2438 0%,#234b68 58%,#3f7897 100%);}
+.brand-hero-accessory {--brand-accent:#c9a55b; background:linear-gradient(135deg,#2b2a25 0%,#565044 58%,#8a7442 100%);}
+.brand-hero-thickness {--brand-accent:#2bb3b1; background:linear-gradient(135deg,#072e38 0%,#0d5a63 58%,#168b8a 100%);}
 .brand-catalog .sync-catalog-nav {margin:0 0 13px; padding:15px 16px; background:#f7f8fa; border-color:#e1e5ea;}
 .brand-catalog .sync-catalog-nav a:hover {border-color:var(--brand-accent,#cf1f2f); color:var(--brand-accent,#cf1f2f);}
 .brand-catalog .sync-source-note {margin:11px 0 8px;}
