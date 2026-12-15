@@ -767,3 +767,40 @@ html {scroll-behavior:smooth;}
 .brand-catalog .sync-page-quote {margin:8px 0 55px;}
 .brand-catalog .sync-page-quote .inq-head h2 {color:#16294b;}
 .brand-catalog .sync-page-quote .inq-head .kicker {color:var(--brand-accent,#cf1f2f);}
+
+/* Cloeren-style Syncro catalogue: shared hero, white media and product grid. */
+.brand-hero-syncro {--brand-accent:#d7aa61;background:linear-gradient(135deg,#14252f 0%,#29444f 58%,#527371 100%);}
+.brand-catalog .sync-product-media {height:235px;padding:15px;background:#fff;border-bottom:1px solid #edf0f3;}
+.brand-catalog .sync-product-media img {max-width:100%;max-height:205px;width:auto;height:auto;object-fit:contain;}
+.brand-catalog .sync-product-body {padding:17px 18px 18px;}
+.brand-catalog .sync-product-body h3 {margin:6px 0 8px;font-size:19px;}
+.brand-catalog .sync-product-category {color:var(--brand-accent,#cf1f2f);}
+.brand-catalog .sync-product-summary {min-height:75px;}
+.brand-catalog .brand-product-actions .sync-card-quote {margin-top:0;background:var(--brand-accent,#cf1f2f);color:#16294b;}
+.brand-catalog .brand-product-actions .sync-card-quote:hover {background:#16294b;color:#fff;}
+.brand-catalog .sync-process-grid {gap:17px;}
+.brand-catalog .sync-process-card {display:flex;flex-direction:column;align-items:stretch;border:1px solid #e1e5ea;background:#fff;}
+.brand-catalog .sync-process-card .sync-product-body {padding:17px 18px 18px;}
+.brand-catalog .sync-process-card .sync-product-body h3 {margin:6px 0 9px;font-size:19px;}
+.brand-catalog .sync-process-card .sync-product-summary {min-height:0;}
+.brand-catalog .sync-process-categories {margin-top:auto;}
+.brand-catalog .sync-process-card>.sync-product-media {flex:none;height:235px;padding:15px;border-right:0;border-bottom:1px solid #edf0f3;background:#fff;}
+.brand-catalog .sync-process-card .sync-process-categories a {color:var(--brand-accent,#cf1f2f);}
+.brand-catalog .sync-measure-item {gap:25px;margin:17px 0;padding:22px;background:#fff;border:1px solid #e1e5ea;}
+.brand-catalog .sync-measure-item:first-child {padding-top:22px;border-top:1px solid #e1e5ea;}
+.brand-catalog .sync-measure-media {flex:0 0 235px;height:225px;padding:15px;border-bottom:0;background:#fff;}
+.brand-catalog .sync-measure-body h3 {font-size:23px;margin:6px 0 10px;}
+.brand-catalog .sync-measure-lead {font-size:12.5px;}
+.brand-catalog .sync-measure-type {color:var(--brand-accent,#cf1f2f);}
+.brand-catalog .sync-page-quote {margin:8px 0 55px;padding-top:37px;border-top:1px solid #e1e5eb;}
+.brand-catalog .sync-page-quote .inq-head h2 {color:#16294b;font-size:26px;margin:8px 0 9px;}
+.brand-catalog .sync-page-quote .inq-head .kicker {color:var(--brand-accent,#cf1f2f);}
+.syncro-cloeren-catalogue .sync-catalog-section:first-of-type {border-top:0;}
+
+/* Pactive R&D retains its legacy content and gains a compact inquiry section. */
+.pactive-rd-inquiry {padding-top:20px;margin-top:24px;border-top:1px solid #e1e5eb;}
+.pactive-rd-inquiry-link {display:inline-block;margin:0 0 16px;}
+.pactive-rd-inquiry .sync-page-quote {margin-bottom:0;padding-top:0;border-top:0;}
+.pactive-rd-inquiry .sync-page-quote .inq-head h2 {color:#16294b;}
+
+.brand-catalog .sync-process-grid {gap:17px;grid-template-columns:repeat(2,minmax(0,1fr));}
