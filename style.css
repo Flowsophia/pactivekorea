@@ -536,3 +536,23 @@ html {scroll-behavior:smooth;}
 .sync-card {display:flex; flex-direction:column;}
 .sync-body {display:flex; flex-direction:column; flex:1;}
 .sync-more {margin-top:auto; padding-top:12px;}
+
+/* Syncro category catalog */
+.sync-others-link {margin-top:10px; font-size:12.5px;}
+.sync-others-link a {color:#16294b; font-weight:700;}
+.sync-others-link a:hover {color:#cf1f2f;}
+.sync-cats-wrap {margin-top:8px; padding:38px 0 30px; border-bottom:1px solid #ececec;}
+.sync-cats-head .kicker {font-size:10px; letter-spacing:.22em; color:#cf1f2f; font-weight:700;}
+.sync-cats-head h3 {font-size:24px; color:#111; margin:8px 0 10px; letter-spacing:-0.02em;}
+.sync-cats-head p {font-size:13px; color:#555; line-height:1.75; max-width:760px;}
+.sync-cats {display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:24px;}
+.sync-cat-card {display:flex; flex-direction:column; border:1px solid #e8e8e8; background:#fff; padding:16px 16px 18px; transition:border-color .2s, box-shadow .2s;}
+.sync-cat-card:hover {border-color:#cf1f2f; box-shadow:0 10px 24px rgba(15,27,52,.08);}
+.sync-cat-img {height:120px; background:#fafafa; display:flex; align-items:center; justify-content:center; margin-bottom:12px;}
+.sync-cat-img img {max-height:104px; max-width:86%; width:auto;}
+.sync-cat-name {font-size:11px; letter-spacing:.12em; color:#16294b; font-weight:700;}
+.sync-cat-ko {font-size:13px; color:#cf1f2f; font-weight:700; margin:4px 0 7px;}
+.sync-cat-desc {font-size:11.5px; color:#666; line-height:1.55; min-height:36px;}
+.sync-cat-list {font-size:10.5px; color:#9099a8; line-height:1.5; margin-top:8px;}
+.sync-cat-quote {margin-top:auto; padding-top:10px; font-size:11.5px; color:#16294b; font-weight:700;}
+.sync-cat-card:hover .sync-cat-quote {color:#cf1f2f;}
