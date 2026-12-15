@@ -989,3 +989,57 @@ html {scroll-behavior:smooth;}
   html.nav-enhanced #content p.com_logo {margin-bottom:25px;padding-bottom:18px;}
   html.nav-enhanced #content div.sub_tit img,html.nav-enhanced #content p.com_logo img {max-width:100%;height:auto;max-height:60px;object-fit:contain;}
 }
+
+/* ===== Mobile home, inquiry forms & news legibility (2026-12-15) ===== */
+@media (max-width:1199px) {
+  html.nav-enhanced .inq-float {display:none !important;}
+  html.nav-enhanced .inq-inner {width:100%;max-width:1100px;margin:0 auto;padding:0 16px;box-sizing:border-box;}
+  html.nav-enhanced .sync-page-quote .inq-inner {width:100%;padding:0;margin:0;}
+  html.nav-enhanced .inq-card {display:flex;flex-direction:column;width:100%;max-width:100%;min-width:0;box-sizing:border-box;gap:24px;padding:24px 18px;}
+  html.nav-enhanced .inq-card.inq-card-solo {display:block;padding:24px 18px !important;}
+  html.nav-enhanced .sync-page-quote .inq-card.inq-card-solo {padding:24px 18px !important;}
+  html.nav-enhanced .inq-form,html.nav-enhanced .inq-aside {width:100%;max-width:100%;min-width:0;flex:1 1 auto;box-sizing:border-box;}
+  html.nav-enhanced .inq-row {display:flex;flex-direction:column;gap:0;width:100%;min-width:0;}
+  html.nav-enhanced .inq-row .inq-field {width:100%;max-width:100%;min-width:0;flex:1 1 auto;}
+  html.nav-enhanced .inq-field {width:100%;max-width:100%;min-width:0;box-sizing:border-box;}
+  html.nav-enhanced .inq-field input,html.nav-enhanced .inq-field textarea,html.nav-enhanced .inq-field select {width:100%;max-width:100%;min-width:0;box-sizing:border-box;}
+  html.nav-enhanced .inq-phone {display:grid;grid-template-columns:92px minmax(0,1fr);gap:8px;width:100%;max-width:100%;min-width:0;}
+  html.nav-enhanced .inq-phone select {width:100%;min-width:0;max-width:100%;flex:none;}
+  html.nav-enhanced .inq-phone input {width:100%;min-width:0;max-width:100%;}
+  html.nav-enhanced .inq-lang {max-width:100%;}
+  html.nav-enhanced .inq-consent {width:100%;min-width:0;}
+  html.nav-enhanced .inq-actions {gap:12px;}
+  html.nav-enhanced .inq-note {margin-left:0;}
+  html.nav-enhanced .inq-head h2 {font-size:25px;line-height:1.4;overflow-wrap:break-word;}
+  html.nav-enhanced .inq-head p {font-size:13px;overflow-wrap:break-word;}
+  html.nav-enhanced #content #bo_list table {display:table !important;width:100% !important;max-width:100%;min-width:0;table-layout:fixed;overflow:visible;}
+  html.nav-enhanced #bo_list form {width:100%;margin:0;}
+  html.nav-enhanced #bo_list tr > :nth-child(1) {width:42px;max-width:42px;min-width:42px;}
+  html.nav-enhanced #bo_list tr > :nth-child(4) {width:64px;max-width:64px;min-width:64px;}
+  html.nav-enhanced #bo_list tr > :nth-child(2) {width:auto;min-width:0;text-align:left;}
+  html.nav-enhanced #bo_list tr > :nth-child(3),html.nav-enhanced #bo_list tr > :nth-child(5) {display:none !important;}
+  html.nav-enhanced #bo_list table th,html.nav-enhanced #bo_list table td {padding:12px 6px !important;box-sizing:border-box;font-size:12px;line-height:1.7;word-break:normal !important;overflow-wrap:anywhere;}
+  html.nav-enhanced #bo_list table th {font-size:11px;white-space:normal;vertical-align:middle;}
+  html.nav-enhanced #bo_list .td_subject a {display:inline;white-space:normal !important;word-break:normal !important;overflow-wrap:anywhere;line-height:1.7;text-align:left;}
+  html.nav-enhanced #bo_list tbody tr {height:auto;}
+  html.nav-enhanced #bo_list .td_subject img {vertical-align:middle;margin-left:4px;}
+  html.nav-enhanced #bo_list .bo_sch {display:flex;gap:6px;width:100%;max-width:100%;box-sizing:border-box;}
+  html.nav-enhanced #bo_list .bo_sch select {flex:0 1 110px;min-width:0;max-width:110px;}
+  html.nav-enhanced #bo_list .bo_sch input[type=text] {flex:1 1 0;width:auto;min-width:0;max-width:100%;box-sizing:border-box;}
+}
+@media (max-width:600px) {
+  html.nav-enhanced #news {padding:36px 0 40px;}
+  html.nav-enhanced #news .wrap {gap:22px;padding:0 18px;}
+  html.nav-enhanced .news-date {font-size:12px;line-height:1.65;overflow-wrap:break-word;}
+  html.nav-enhanced .news-main h2 {font-size:22px;line-height:1.4;white-space:normal;overflow-wrap:break-word;word-break:normal;margin:10px 0 14px;}
+  html.nav-enhanced .news-desc {font-size:14px;line-height:1.8;white-space:normal;overflow-wrap:break-word;word-break:normal;}
+  html.nav-enhanced .news-brands {gap:6px;margin-top:18px;}
+  html.nav-enhanced .news-brands span {font-size:11px;padding:4px 10px;}
+  html.nav-enhanced .news-cta {font-size:13px;padding:12px 18px;margin-top:4px;}
+  html.nav-enhanced .home-eyebrow {font-size:10px;letter-spacing:.20em;line-height:1.8;}
+  html.nav-enhanced .home-title {font-size:24px !important;line-height:1.5 !important;white-space:normal !important;word-break:normal;overflow-wrap:break-word;text-wrap:balance;max-width:100%;margin:12px 0 18px;letter-spacing:-.025em;}
+  html.nav-enhanced .home-lead {font-size:14px;line-height:1.85;overflow-wrap:break-word;}
+  html.nav-enhanced .about-lines {margin-top:25px;}
+  html.nav-enhanced .about-lines p {font-size:14px !important;line-height:1.9;word-break:normal !important;overflow-wrap:break-word;letter-spacing:0;}
+  html.nav-enhanced #about {padding-bottom:46px;}
+}
