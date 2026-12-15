@@ -26,7 +26,7 @@ var g5_cookie_domain = "";
 <script src="../../gnuboard5/js/common.js"></script>
 <script src="../../gnuboard5/js/wrest.js"></script>
 
-<meta name="viewport" content="width=1200">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 </head>
 <body>
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
@@ -40,25 +40,14 @@ var g5_cookie_domain = "";
 <meta property="og:title" content="">
 <meta property="og:description" content="">
 <title>PACTIVE KOREA</title>
-<link href="../../en/style.css" rel="stylesheet" type="text/css" />
+<link href="../../en/style.css?v=20261215-2" rel="stylesheet" type="text/css" />
 <script language="javascript" src="../../en/jquery-1.7.1.min.js" type="text/javascript"></script>
 <script language="javascript" src="../../en/jquery.motionj.fadeBanner.js" type="text/javascript"></script>
 <script language="javascript" src="../../en/menulink.js" type="text/javascript"></script>
 
-<script type="text/javascript">
-$(document).ready(function() {
-$("#topmenu .gnb>li").hover(function() {
-var aa = $(this).find("img");
-if (aa.length) { var aasrc = $(aa).attr("src"); $(aa).attr("src", aasrc.replace("_off","_on")); }
-$(this).find(".gsub").slideDown("fast");
-} , function() {
-var aa = $(this).find("img");
-if (aa.length) { var aasrc = $(aa).attr("src"); $(aa).attr("src", aasrc.replace("_on","_off")); }
-$(this).find(".gsub").slideUp("fast");
-});
 
-});
-</script>
+<!-- Legacy hover animation removed: navigation.js owns submenus. -->
+
 
 <script type="text/javascript">
 (function($){
@@ -325,6 +314,7 @@ delay : 5000	// 모션이 되는 중간 딜레이
 <!-- tail //-->
 </div>
 <!-- footer //-->
+<script type="text/javascript" src="../../js/navigation.js?v=20261215-2"></script>
 </body>
 </html>
 <!-- 사용스킨 : eng_notice -->

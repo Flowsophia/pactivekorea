@@ -12,25 +12,14 @@
 <meta property="og:title" content="">
 <meta property="og:description" content="">
 <title>신크로 (Syncro) 공정별 솔루션 | 팩티브코리아</title>
-<link href="style.css" rel="stylesheet" type="text/css" />
+<link href="style.css?v=20261215-2" rel="stylesheet" type="text/css" />
 <script language="javascript" src="jquery-1.7.1.min.js" type="text/javascript"></script>
 <script language="javascript" src="jquery.motionj.fadeBanner.js" type="text/javascript"></script>
 <script language="javascript" src="menulink.js" type="text/javascript"></script>
 
-<script type="text/javascript">
-$(document).ready(function() {
-$("#topmenu .gnb>li").hover(function() {
-var aa = $(this).find("img");
-if (aa.length) { var aasrc = $(aa).attr("src"); $(aa).attr("src", aasrc.replace("_off","_on")); }
-$(this).find(".gsub").slideDown("fast");
-} , function() {
-var aa = $(this).find("img");
-if (aa.length) { var aasrc = $(aa).attr("src"); $(aa).attr("src", aasrc.replace("_on","_off")); }
-$(this).find(".gsub").slideUp("fast");
-});
 
-});
-</script>
+<!-- Legacy hover animation removed: navigation.js owns submenus. -->
+
 
 <script type="text/javascript">
 (function($){
@@ -45,7 +34,7 @@ delay : 5000	// 모션이 되는 중간 딜레이
 </script>
 
 
-<meta name="viewport" content="width=1200">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 </head>
 
 <body>
@@ -386,5 +375,6 @@ delay : 5000	// 모션이 되는 중간 딜레이
 </script>
 
 <script src="js/inquiry.js"></script>
+<script type="text/javascript" src="js/navigation.js?v=20261215-2"></script>
 </body>
 </html>
