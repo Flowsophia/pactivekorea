@@ -735,6 +735,7 @@ html {scroll-behavior:smooth;}
 .brand-hero-vea {--brand-accent:#b83a44; background:linear-gradient(135deg,#3a1115 0%,#8a2630 100%);}
 .brand-hero-hildebrand {--brand-accent:#1c83a0; background:linear-gradient(135deg,#0b2f4a 0%,#1c6b8a 100%);}
 .brand-hero-flexofem {--brand-accent:#c0392b; background:linear-gradient(135deg,#2a1216 0%,#7e2029 100%);}
+.brand-hero-frigosystem {--brand-accent:#c8102e; background:linear-gradient(135deg,#240b10 0%,#7d1720 58%,#b83a1e 100%);}
 .brand-catalog .sync-catalog-nav {margin:0 0 13px; padding:15px 16px; background:#f7f8fa; border-color:#e1e5ea;}
 .brand-catalog .sync-catalog-nav a:hover {border-color:var(--brand-accent,#cf1f2f); color:var(--brand-accent,#cf1f2f);}
 .brand-catalog .sync-source-note {margin:11px 0 8px;}
