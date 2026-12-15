@@ -704,3 +704,6 @@ html {scroll-behavior:smooth;}
 .sync-process-body {justify-content:flex-start; padding:19px 24px 21px;}
 .sync-process-summary {min-height:0;}
 .sync-measure-media {flex:0 0 300px; height:290px; padding:16px;}
+
+/* White media panels blend the official white-background renders cleanly. */
+.sync-thumb,.sync-item-media,.sync-cat-img,.sync-route-media,.sync-product-media,.sync-measure-media {background:#fff;}
