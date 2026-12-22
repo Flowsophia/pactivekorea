@@ -1064,3 +1064,10 @@ html {scroll-behavior:smooth;}
 }
 @media (min-width:1200px) {.market-mobile-groups {display:none !important;}}
 .inq-status.warn {background:#fff8e7; border:1px solid #ecd7a2; color:#785b16;}
+
+/* Optional manual delivery after the successful automatic request. */
+.inq-status .inq-optional {margin-top:14px; padding-top:12px; border-top:1px solid #e6d7aa; font-size:13px; line-height:1.7;}
+.inq-status .inq-optional p {margin:0 0 10px;}
+.inq-status .inq-optional .btns {margin-top:8px;}
+.inq-status .inq-optional .inq-mail {background:#fff3cc; color:#604a16; border-color:#d2ad5c;}
+.inq-status .inq-optional .inq-copy {background:#fff; color:#604a16; border-color:#d2ad5c;}

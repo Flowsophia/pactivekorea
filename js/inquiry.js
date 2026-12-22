@@ -14,8 +14,9 @@
     need: '필수 항목(이름, 이메일, 문의 내용)과 개인정보 동의를 확인해 주세요.',
     badEmail: '이메일 주소 형식을 확인해 주세요.',
     sending: '보내는 중…',
-    uncertain: '전송 확인이 지연되었습니다. 이미 접수되었을 수 있으므로 중복 전송을 피하려면 innovation 메일함을 먼저 확인해 주세요. 확인되지 않으면 아래 버튼으로 보내주세요.',
-    queued: '문의 전송 요청을 완료했습니다. 같은 문의를 다시 보내실 필요가 없습니다. 접수 내용은 innovation 메일함에서 확인합니다.',
+    queued: '문의 전송 요청을 완료했습니다. 접수 내용은 innovation 메일함에서 확인합니다.',
+    optional: '드물게 프로그램 오류로 메일이 도착하지 않을 수 있습니다. 더 확실하게 전달하려면 아래 버튼으로 이메일 앱에서도 보내 주세요. (선택사항)',
+    optionalButton: '이메일 앱으로도 보내기',
     sent: '문의가 접수되었습니다. 담당자가 확인 후 영업일 기준 2~3일 안에 답변드리겠습니다.',
     failed: '자동 전송이 원활하지 않습니다. 아래 내용을 복사해 이메일로 보내주시면 바로 처리하겠습니다.',
     openMail: '이메일 앱으로 보내기',
@@ -26,8 +27,9 @@
     need: 'Please fill in your name, e-mail and message, and tick the privacy consent.',
     badEmail: 'Please check the e-mail address.',
     sending: 'Sending…',
-    uncertain: 'Delivery confirmation was delayed. The inquiry may already have arrived, so please check the innovation mailbox before sending again. If it is not there, use the buttons below.',
-    queued: 'Your inquiry has been submitted. Please do not send it again. Submitted details can be checked in the innovation mailbox.',
+    queued: 'Your inquiry has been submitted. Submitted details can be checked in the innovation mailbox.',
+    optional: 'On rare occasions, a program error may prevent the e-mail from arriving. For extra assurance, you can also send it through your e-mail app using the button below. (Optional)',
+    optionalButton: 'Also send in e-mail app',
     sent: 'Thank you. Your inquiry has been received and our team will reply within two to three business days.',
     failed: 'The automatic delivery did not go through. Please copy the message below and send it by e-mail instead.',
     openMail: 'Open in e-mail app',
@@ -71,12 +73,21 @@
     });
   }
 
+  function completed(subject, body) {
+    var mailto = 'mailto:' + INBOX + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    show(esc(T.queued) +
+      '<div class="inq-optional"><p>' + esc(T.optional) + '</p>' +
+      '<div class="btns"><a class="inq-mail" href="' + mailto + '">' + esc(T.optionalButton) + '</a>' +
+      '<button type="button" class="inq-copy">' + esc(T.copy) + '</button></div></div>', 'ok');
+    bindCopy(subject + '\n\n' + body, statusEl.querySelector('.inq-copy'));
+  }
+
   function fallback(subject, body, delayed) {
     var mailto = 'mailto:' + INBOX + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
-    show(esc(delayed ? T.uncertain : T.failed) +
+    show(esc(T.failed) +
       '<div class="btns"><a class="inq-mail" href="' + mailto + '">' + esc(T.openMail) + '</a>' +
       '<button type="button" class="inq-copy">' + esc(T.copy) + '</button></div>' +
-      '<pre>' + esc(subject + '\n\n' + body) + '</pre>', delayed ? 'warn' : 'err');
+      '<pre>' + esc(subject + '\n\n' + body) + '</pre>', 'err');
     bindCopy(subject + '\n\n' + body, statusEl.querySelector('.inq-copy'));
   }
 
@@ -163,7 +174,7 @@
     }
     if (finish(1000)) {
       form.reset();
-      show(esc(T.queued), 'ok');
+      completed(subject, body);
       frame.remove(); deliveryForm.remove();
       // Keep the same button locked briefly after clearing the fields.
       if (btn) btn.disabled = true;
