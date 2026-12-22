@@ -123,9 +123,9 @@
     if (btn) btn.disabled = true;
     show(esc(T.sending), '');
 
-    // URL-encoded form data is a simple cross-origin request (no CORS preflight),
-    // which is more reliable in Samsung Internet and mobile in-app browsers.
-    var payload = new URLSearchParams({
+    // Keep the JSON shape accepted by FormSubmit AJAX; mobile response waiting
+    // is bounded separately so the form never stays in a permanent Sending state.
+    var payload = {
       _subject: subject,
       _template: 'table',
       _captcha: 'false',
@@ -138,7 +138,7 @@
       message: message,
       page: location.href,
       consent: 'yes'
-    });
+    };
 
     timeoutId = window.setTimeout(function () {
       if (!form.inqPending) return;
@@ -151,8 +151,8 @@
     try {
       request = fetch(ENDPOINT, {
         method: 'POST',
-        headers: { 'Accept': 'application/json' },
-        body: payload.toString(),
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify(payload),
         signal: controller ? controller.signal : undefined
       });
     } catch (e) {
