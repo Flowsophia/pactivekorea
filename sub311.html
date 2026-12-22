@@ -247,7 +247,7 @@ delay : 5000	// 모션이 되는 중간 딜레이
 <script>/* BRAND_PREFILL */
 (function() { var links=document.querySelectorAll('.sync-quote-btn'); var message=document.getElementById('inq-msg'); if(!links.length||!message) return; var labels={product:"제품: "}; var help="문의하실 내용(라인 사양, 납기, 설치 조건 등)을 적어주세요."; for(var i=0;i<links.length;i++) { links[i].addEventListener('click',function() { var kind=this.getAttribute('data-quote-kind')||'product'; var value=this.getAttribute('data-quote')||''; message.value=(labels[kind]||labels.product)+value+'\n\n'+help; window.setTimeout(function() { try { message.focus({preventScroll:true}); } catch(e) { message.focus(); } },420); }); } })();
 </script>
-<script src="js/inquiry.js?v=20261222-3"></script>
+<script src="js/inquiry.js?v=20261222-4"></script>
 <script type="text/javascript" src="js/navigation.js?v=20261215-2"></script>
 </body>
 
