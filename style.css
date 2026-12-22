@@ -1066,3 +1066,4 @@ html {scroll-behavior:smooth;}
   html.nav-enhanced .market-mobile-companies a:hover {color:#b92b16;background:#fff9e9;}
 }
 @media (min-width:1200px) {.market-mobile-groups {display:none !important;}}
+.inq-status.warn {background:#fff8e7; border:1px solid #ecd7a2; color:#785b16;}
